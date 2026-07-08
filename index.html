@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dominex - Formule Avancée pour la Performance Masculine</title>
+    <style>
+        :root {
+            --primary-color: #0b3d91; /* Bleu professionnel et sérieux */
+            --secondary-color: #28a745; /* Vert haute conversion */
+            --text-color: #333333;
+            --bg-color: #f4f7f6;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: var(--white);
+            padding: 40px 50px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        h1 {
+            color: var(--primary-color);
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 1.8rem;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+
+        p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        .product-highlight {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            margin: 40px 0;
+            background-color: #f9fbfd;
+            padding: 30px;
+            border-radius: 10px;
+            border: 1px solid #e1e8ed;
+        }
+
+        .product-image {
+            flex: 1;
+            text-align: center;
+            background-color: #fff;
+            padding: 20px;
+            border: 1px dashed #ccc;
+            border-radius: 8px;
+        }
+
+        .product-image img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .product-benefits {
+            flex: 2;
+        }
+
+        .product-benefits ul {
+            list-style: none;
+        }
+
+        .product-benefits li {
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            position: relative;
+            padding-left: 30px;
+        }
+
+        .product-benefits li::before {
+            content: '✓';
+            color: var(--secondary-color);
+            font-weight: bold;
+            font-size: 1.4rem;
+            position: absolute;
+            left: 0;
+            top: -2px;
+        }
+
+        /* Pricing Section */
+        .pricing-section {
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .pricing-card {
+            background: var(--white);
+            border: 2px solid #e1e8ed;
+            border-radius: 10px;
+            padding: 30px 20px;
+            text-align: center;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-color);
+        }
+
+        .pricing-card.best-value {
+            border-color: var(--secondary-color);
+            position: relative;
+            box-shadow: 0 10px 20px rgba(40, 167, 69, 0.1);
+        }
+
+        .best-value-badge {
+            background: var(--secondary-color);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            white-space: nowrap;
+        }
+
+        .package-title {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-size: 2.5rem;
+            color: #333;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .price span {
+            font-size: 1rem;
+            color: #777;
+            font-weight: normal;
+        }
+
+        .cta-button {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background-color: var(--secondary-color);
+            color: var(--white);
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 5px;
+            margin-top: 20px;
+            transition: background-color 0.3s ease;
+            text-transform: uppercase;
+        }
+
+        .cta-button:hover {
+            background-color: #218838;
+        }
+
+        .secure-checkout {
+            margin-top: 15px;
+            font-size: 0.9rem;
+            color: #666;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+        }
+
+        .disclaimer {
+            font-size: 0.8rem;
+            color: #999;
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+
+        @media (max-width: 768px) {
+            .product-highlight {
+                flex-direction: column;
+            }
+            .container {
+                padding: 20px;
+                margin: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <h1>Maximisez Vos Performances Masculines et Retrouvez Votre Vigueur Naturelle</h1>
+        
+        <p>Chaque homme mérite de se sentir au sommet de son potentiel, avec une confiance absolue et une endurance optimale. Face aux exigences quotidiennes, maintenir un niveau de performance élevé est essentiel pour s'épanouir pleinement.</p>
+        
+        <p>Pour répondre précisément aux besoins des hommes exigeants, la recherche a développé une solution ciblée axée sur la puissance et la résistance masculine. Découvrez l'impact de <strong>DOMINEX</strong> sur votre quotidien.</p>
+
+        <div class="product-highlight">
+            <div class="product-image">
+                <img src="dominex.png" alt="Flacon Dominex - Formule Masculine">
+                <p style="font-size: 0.8rem; margin-top: 10px; color: #888;">Formule Concentrée Haute Performance</p>
+            </div>
+            
+            <div class="product-benefits">
+                <h2 style="margin-top: 0;">Pourquoi Opter pour DOMINEX ?</h2>
+                <p>Spécifiquement élaboré pour l'aprimoramento (l'amélioration) et le soutien des attributs masculins, Dominex est le choix de référence pour booster votre quotidien.</p>
+                <ul>
+                    <li><strong>Amplification de la Puissance :</strong> Conçu pour maximiser l'intensité et l'énergie masculine lors de vos moments clés.</li>
+                    <li><strong>Endurance et Résistance Accrues :</strong> Repoussez vos limites physiques avec une constance remarquable.</li>
+                    <li><strong>Confiance et Virilité Libérées :</strong> Retrouvez l'assurance nécessaire pour performer au maximum.</li>
+                    <li><strong>Action Ciblée et Rapide :</strong> Une formule haut de gamme qui agit en harmonie avec votre corps.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="pricing-section">
+            <h2>Sélectionnez Votre Option de Performance</h2>
+            <p>Bénéficiez d'une réduction exclusive en commandant dès aujourd'hui votre pack officiel. Vous serez redirigé vers notre plateforme sécurisée pour finaliser votre commande en ligne.</p>
+
+            <div class="pricing-grid">
+                
+                <div class="pricing-card">
+                    <div class="package-title">Pack Initial</div>
+                    <p style="color: #666; margin-bottom: 10px;">2 Bouteilles</p>
+                    <div class="price">89,95 $ <span>/ ch.</span></div>
+                    <a href="https://www.firewolftrack.com/329S9ZBB/22NHSJ8C/" class="cta-button">Acheter en ligne</a>
+                    <div class="secure-checkout">
+                        🔒 Paiement En Ligne Sécurisé
+                    </div>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="package-title">Pack Intermédiaire</div>
+                    <p style="color: #666; margin-bottom: 10px;">3 Bouteilles</p>
+                    <div class="price">78,65 $ <span>/ ch.</span></div>
+                    <a href="https://www.firewolftrack.com/329S9ZBB/22NHSJ8C/" class="cta-button">Acheter en ligne</a>
+                    <div class="secure-checkout">
+                        🔒 Paiement En Ligne Sécurisé
+                    </div>
+                </div>
+
+                <div class="pricing-card best-value">
+                    <div class="best-value-badge">OFFRE RECOMMANDÉE</div>
+                    <div class="package-title">Pack Performance</div>
+                    <p style="color: #666; margin-bottom: 10px;">5 Bouteilles</p>
+                    <div class="price">59,95 $ <span>/ ch.</span></div>
+                    <a href="https://www.firewolftrack.com/329S9ZBB/22NHSJ8C/" class="cta-button">Acheter en ligne</a>
+                    <div class="secure-checkout">
+                        🔒 Paiement En Ligne Sécurisé
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="disclaimer">
+            *Avertissement : Les résultats individuels peuvent varier. Ce produit est une formule de soutien pour hommes et ne remplace pas l'avis d'un médecin. Veuillez valider l'utilisation de toute formule de performance auprès d'un professionnel de la santé si vous suivez un traitement.
+        </div>
+
+    </div>
+
+</body>
+</html>
